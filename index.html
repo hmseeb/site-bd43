@@ -6,7 +6,7 @@
 <title>American Eagle Septic — Septic Service Around Houston, TX</title>
 <meta name="description" content="American Eagle Septic handles septic tank pumping, inspections and emergency repairs within 80 miles of Houston, Texas. 24/7 emergency availability, same-day service and free estimates. Call (346) 218-2590.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0a2441">
+<meta name="theme-color" content="#f9f6ed">
 <meta name="format-detection" content="telephone=yes">
 <meta property="og:type" content="website">
 <meta property="og:title" content="American Eagle Septic — Septic Service Around Houston, TX">
@@ -15,6 +15,8 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/favicon.svg">
+<link rel="preload" href="assets/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
@@ -23,7 +25,7 @@
 <header class="topbar">
   <div class="wrap topbar__in">
     <a class="mark" href="#top" aria-label="American Eagle Septic — home">
-      <img src="assets/eagle.png" alt="">
+      <img src="assets/eagle.png" width="448" height="357" alt="">
       <span>American Eagle <b>Septic</b></span>
     </a>
     <nav class="topnav" aria-label="Primary">
@@ -32,22 +34,39 @@
       <a href="#contact">Contact</a>
       <a href="#estimate">Free estimate</a>
     </nav>
+    <div class="menu">
+      <a class="menu-toggle" href="#mobile-nav" aria-label="Open navigation menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg></a>
+      <nav id="mobile-nav" aria-label="Mobile" tabindex="-1">
+        <a href="#services">Services</a>
+        <a href="#area">Service area</a>
+        <a href="#contact">Contact</a>
+        <a href="#estimate">Free estimate</a>
+      </nav>
+      <a class="menu-close" href="#top" aria-label="Close navigation menu">×</a>
+    </div>
     <a class="btn" href="tel:+13462182590" data-call="header"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6 2H4a2 2 0 0 0-2 2c0 10 8 18 18 18a2 2 0 0 0 2-2v-3a2 2 0 0 0-1.6-2l-4-1a2 2 0 0 0-2 .6L13 16a15 15 0 0 1-5-5l1.4-1.4a2 2 0 0 0 .6-2l-1-4A2 2 0 0 0 7 2Z"/></svg>(346) 218-2590</a>
+    <!-- sticky mobile call bar -->
+    <div class="callbar">
+      <a class="callbar__btn" href="tel:+13462182590" data-call="sticky" aria-label="Call (346) 218-2590">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6 2H4a2 2 0 0 0-2 2c0 10 8 18 18 18a2 2 0 0 0 2-2v-3a2 2 0 0 0-1.6-2l-4-1a2 2 0 0 0-2 .6L13 16a15 15 0 0 1-5-5l1.4-1.4a2 2 0 0 0 .6-2l-1-4A2 2 0 0 0 7 2Z"/></svg>Call
+      </a>
+    </div>
   </div>
 </header>
 
 <main id="main">
   <!-- ============ HERO: typographic poster ============ -->
   <section class="poster" id="top">
-    <div class="wrap">
-      <p class="eyebrow">24/7 emergency service</p>
-      <h1>Septic pumping &amp; repair <span>in Greater Houston</span></h1>
-      <p class="lede">Tank backing up? Septic alarm going off? Call us any time. We’re here for repairs, inspections and routine pumping, too.</p>
+    <div class="poster__copy">
+      <p class="eyebrow"><span aria-hidden="true">★</span> Greater Houston, Texas</p>
+      <h1>Septic service,<br><span>day or night.</span></h1>
+      <p class="lede">Septic tank pumping, inspections and repairs for Houston homes and businesses.</p>
       <div class="actions">
         <a class="btn" href="tel:+13462182590" data-call="hero"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6 2H4a2 2 0 0 0-2 2c0 10 8 18 18 18a2 2 0 0 0 2-2v-3a2 2 0 0 0-1.6-2l-4-1a2 2 0 0 0-2 .6L13 16a15 15 0 0 1-5-5l1.4-1.4a2 2 0 0 0 .6-2l-1-4A2 2 0 0 0 7 2Z"/></svg>(346) 218-2590</a>
-        <a class="btn secondary" href="#estimate">Get a free estimate</a>
+        <a class="secondary" href="#estimate">Free estimate <svg width="22" height="18" viewBox="0 0 22 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 9h20M12 1l8 8-8 8"/></svg></a>
       </div>
     </div>
+    <img class="truck" src="assets/houston.svg" width="900" height="690" alt="A red septic truck on a country road outside Houston" fetchpriority="high">
       <!-- inset detail: original artwork, cropped tank cutaway -->
           <!-- ground line -->
           <!-- inlet pipe -->
@@ -63,43 +82,53 @@
   <!-- ============ EMERGENCY BAND ============ -->
   <section class="band" aria-labelledby="band-h">
     <div class="wrap band__in">
-      <h2 id="band-h">Sewage backing up?</h2>
-      <p>Stop using water and call right away. Ask about same-day service.</p>
-      <a href="tel:+13462182590" data-call="band">Call (346) 218-2590</a>
+      <svg width="76" height="76" viewBox="0 0 76 76" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
+        <circle cx="38" cy="38" r="33"/><circle cx="38" cy="38" r="28" stroke-width="1.3"/>
+        <path d="M38 15v3m23 20h-3M38 61v-3M15 38h3M38 23v15l12 7"/>
+        <circle cx="38" cy="38" r="2" fill="currentColor"/>
+      </svg>
+      <div>
+        <h2 id="band-h">Sewage backing up?</h2>
+        <p>Stop using water and call us right away. Same-day service is available.</p>
+      </div>
+      <a href="tel:+13462182590" data-call="band"><span>24/7 emergency line</span>(346) 218-2590</a>
     </div>
   </section>
 
   <!-- ============ SERVICES: varied rows, outcome first ============ -->
   <section id="services" aria-labelledby="services-h" class="wrap section">
+    <div>
     <p class="eyebrow">Our services</p>
     <h2 id="services-h">How can we help?</h2>
-    <ul class="services">
-      <li>
-        <h3>Tank pumping &amp; cleaning</h3>
+    <div class="services">
+      <details>
+        <summary>What’s included in a tank pumping?</summary>
         <p>We locate the lids, pump out the tank, rinse the walls and check the inlet and outlet baffles.</p>
-      </li>
-      <li>
-        <h3>Emergency pumping</h3>
+      </details>
+      <details>
+        <summary>My septic alarm is on. What do I do?</summary>
         <p>For an overflowing tank, a backup or a septic alarm, call day or night. Same-day service is available.</p>
-      </li>
-      <li>
-        <h3>Septic inspections</h3>
-        <p>Slow drains, gurgling pipes or a soggy yard? We check the tank, lines and drain field to find the cause.</p>
-      </li>
-      <li>
-        <h3>Line &amp; drain field repairs</h3>
+      </details>
+      <details>
+        <summary>Why are all my drains slow?</summary>
+        <p>When several drains slow down together, the problem may be beyond a single sink. We inspect the tank, lines and drain field to find the cause.</p>
+      </details>
+      <details>
+        <summary>Can you fix a soggy drain field?</summary>
         <p>We repair clogged or broken lines, baffles, distribution boxes and drain fields. We’ll explain when a part needs replacing.</p>
-      </li>
-      <li>
-        <h3>Routine maintenance</h3>
+      </details>
+      <details>
+        <summary>How often should I schedule a check?</summary>
         <p>We schedule pumping and system checks based on how much water your home, rental or business uses.</p>
-      </li>
-      <li>
-        <h3>Free estimates</h3>
+      </details>
+      <details>
+        <summary>What will the work cost?</summary>
         <p>Tell us what’s happening and where you are. We’ll explain the work and give you a price before we start.</p>
         <a href="#estimate">Request an estimate</a>
-      </li>
-    </ul>
+      </details>
+    </div>
+    </div>
+    <img class="portrait" src="assets/service.jpg" width="750" height="1054" loading="lazy" alt="American Eagle Septic on the job">
   </section>
 
   <!-- ============ PROCESS / DIAGRAM FOCAL POINT ============ -->
@@ -116,9 +145,10 @@
       <div>
         <p class="eyebrow">American Eagle Septic</p>
         <h2 id="flow-h">Where you’re treated like family</h2>
-        <p>You don’t have to know what’s wrong to call us. Tell us what you’ve noticed. We’ll listen, walk you through the next step and explain what we find at your property.</p>
+        <p>“The tub gurgles when I flush the toilet.” That’s enough to start a conversation. You don’t need to know which part is wrong. We’ll listen, check your system and explain what we find before you decide on the work.</p>
       </div>
-      <div>
+      <div class="reach">
+        <img src="assets/hero.jpg" width="750" height="346" loading="lazy" alt="American Eagle Septic">
         <p class="eyebrow">Service area</p>
         <h2 id="area-h">Within 80 miles of Houston, Texas</h2>
         <p>We come to homes and businesses across Greater Houston. Not sure you’re in range? Call with your town or nearest cross streets.</p>
@@ -134,7 +164,7 @@
         <h2 id="estimate-h">Request a free estimate</h2>
         <p>Tell us about your property and what you need. We’ll call you back to discuss the work.</p>
         <p class="estimate__urgent">
-          <strong>Emergency or need service today?</strong> Call instead — the phone is the fastest way to reach us.
+          <strong>Need service today?</strong> Call instead.
           <a class="inline-call" href="tel:+13462182590" data-call="form-aside">(346) 218-2590</a>
         </p>
       </div>
@@ -209,21 +239,14 @@
 
 <footer class="foot">
   <div class="wrap foot__in">
-    <p class="foot__mark">American Eagle Septic</p>
+    <a class="mark" href="#top"><img src="assets/eagle.png" alt="" width="448" height="357" loading="lazy"><span>American Eagle <b>Septic</b></span></a>
+    <p data-lv-review="1"><a href="/review">Leave us a review</a></p>
     <a href="tel:+13462182590" data-call="footer">(346) 218-2590</a>
     <p class="foot__small">&copy; <span id="year">2026</span> American Eagle Septic. All rights reserved.</p>
   </div>
 </footer>
 
-<!-- sticky mobile call bar -->
-<div class="callbar">
-  <a class="callbar__btn" href="tel:+13462182590" data-call="sticky">
-    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6 2H4a2 2 0 0 0-2 2c0 10 8 18 18 18a2 2 0 0 0 2-2v-3a2 2 0 0 0-1.6-2l-4-1a2 2 0 0 0-2 .6L13 16a15 15 0 0 1-5-5l1.4-1.4a2 2 0 0 0 .6-2l-1-4A2 2 0 0 0 7 2Z"/></svg><span>Call (346) 218-2590</span>
-  </a>
-</div>
-
 <script src="assets/js/main.js" defer></script>
-<p data-lv-review="1" style="text-align:center;margin:24px 0"><a href="/review">Leave us a review</a></p>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "0a932598fc5b4cc9baf156d875620bd1"}'></script>
 <script defer data-lv-track src="https://vision.leadrai.com/api/forms/8e6abe3d0a325ade625ec53957fbc872/t.js"></script>
 <script src="https://vision.leadrai.com/widget/loader.js" data-lv-widget data-kind="chatbot" data-widget="841a5eff-c743-4f96-becf-a2bb7316fbfa" async></script>
