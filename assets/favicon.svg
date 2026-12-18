@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="American Eagle Septic">
-  <rect width="64" height="64" fill="#ff842f"/>
-  <text x="32" y="43" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="bold" fill="#201f1b" letter-spacing="-1">AE</text>
+  <rect width="64" height="64" fill="#183143"/>
+  <rect y="56" width="64" height="8" fill="#d8313e"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="bold" fill="#fffdf5" letter-spacing="-1">AE</text>
 </svg>

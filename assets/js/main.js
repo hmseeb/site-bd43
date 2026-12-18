@@ -80,14 +80,15 @@
     pumping: 'I’d like an estimate for pumping my septic tank.',
     inspection: 'I’d like to have my septic system inspected.',
     repair: 'I’d like an estimate for a septic repair.',
+    maintenance: 'I’d like an estimate for routine septic system maintenance.',
     unsure: 'I’m not sure what service I need. Please call me to discuss the symptoms.'
   };
 
-  function showChoice(label, preserved) {
+  function showChoice(label, preserved, service) {
     serviceCue.hidden = false;
     serviceCue.querySelector('p').textContent = label + (preserved
       ? ' — We kept your wording. Check that your request below describes the service you want.'
-      : label === 'Not sure' ? ' — Tell us what you noticed and when it started.'
+      : service === 'unsure' ? ' — Tell us what you noticed and when it started.'
       : ' — You can edit your request below.');
   }
 
@@ -102,14 +103,14 @@
     link.addEventListener('click', function (event) {
       if (form.hidden || submitBtn.disabled || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       var service = link.getAttribute('data-service');
-      selected = link.querySelector('span').textContent;
+      selected = link.textContent.trim();
       var preserved = request.value.trim() !== '' && request.value !== generated;
       if (!preserved) {
         generated = messages[service];
         request.value = generated;
         clearFieldError(request);
       }
-      showChoice(selected, preserved);
+      showChoice(selected, preserved, service);
     });
   });
 
